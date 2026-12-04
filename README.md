@@ -86,3 +86,10 @@ py main.py
 
 ## Author
 AI/ML Learning Project — Student Performance Prediction
+## Dataset Attribution
+
+Cortez, P. (2008). Student Performance.
+UCI Machine Learning Repository.
+https://doi.org/10.24432/C5TG7T
+
+License: Creative Commons Attribution 4.0 (CC BY 4.0).
